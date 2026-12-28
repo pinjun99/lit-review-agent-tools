@@ -29,8 +29,8 @@
 - [open-deep-research](https://github.com/nickscamara/open-deep-research) — Open deep-research clone that reasons over web data via Firecrawl. `deep-research`
 - [Agent-Laboratory](https://github.com/SamuelSchmidgall/AgentLaboratory) — Autonomous workflow from literature review through experimentation to report writing. `autonomous-science`
 - [grobid](https://github.com/grobidOrg/grobid) — Extracts structured metadata, references, and sections from scholarly PDFs. `pdf-extraction`
-- [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) — Searches and analyzes arXiv papers and converts them to Markdown for context. `mcp-servers`
 - [paper-search-mcp](https://github.com/openags/paper-search-mcp) — Multi-source search and download across many scholarly databases. `mcp-servers`
+- [arxiv-mcp-server](https://github.com/blazickjp/arxiv-mcp-server) — Searches and analyzes arXiv papers and converts them to Markdown for context. `mcp-servers`
 - [papersgpt-for-zotero](https://github.com/papersgpt/papersgpt-for-zotero) — Zotero plugin to chat with and batch-process PDFs across many models. `reference-management`
 - [scholarly](https://github.com/scholarly-python-package/scholarly) — Pythonic retrieval of authors and publications from Google Scholar. `citation-graphs`
 - [paperai](https://github.com/neuml/paperai) — Semantic search and question answering over medical and scientific papers. `paper-qa-rag`
@@ -51,9 +51,9 @@
 - [semanticscholar](https://github.com/danielnsilva/semanticscholar) — Python client for the Semantic Scholar APIs. `citation-graphs`
 - [ArxivDigest](https://github.com/AutoLLM/ArxivDigest) — Personalized daily arXiv digest with relevancy scoring and email delivery. `citation-graphs`
 - [scipdf_parser](https://github.com/titipata/scipdf_parser) — Python parser for scientific PDFs that extracts content and figures. `pdf-extraction`
+- [medsci-skills](https://github.com/Aperivue/medsci-skills) — Medical-research skills for search, reporting-guideline checks, statistics, and submission. `all-in-one`
 - [Awesome-LLM-Scientific-Discovery](https://github.com/HKUST-KnowComp/Awesome-LLM-Scientific-Discovery) — Survey list of language models in scientific discovery. `awesome-lists`
 - [pyalex](https://github.com/J535D165/pyalex) — Lightweight Python interface to the OpenAlex API. `citation-graphs`
-- [medsci-skills](https://github.com/Aperivue/medsci-skills) — Medical-research skills for search, reporting-guideline checks, statistics, and submission. `all-in-one`
 - [Zochi](https://github.com/IntologyAI/Zochi) — Artificial-scientist system doing end-to-end discovery toward publication. `autonomous-science`
 - [DeepInnovator](https://github.com/HKUDS/DeepInnovator) — Autonomously generates research ideas, hypotheses, and experiment designs. `autonomous-science`
 - [lmms-lab-writer](https://github.com/EvolvingLMMs-Lab/lmms-lab-writer) — Local-first agentic LaTeX writer for AI-assisted academic writing. `writing-peer-review`
